@@ -1,0 +1,9 @@
+name: ModSuite
+version: 1.0
+main: net.mineaus.modsuite.ModSuite
+author: TewPingz
+depend: [LunarClientAPI]
+commands:
+  mod:
+    aliases: [staffMode, modMode, hackerMode, vanish, v, mm, modsuite, h]
+    description: Enable / Disable Mod Suite
